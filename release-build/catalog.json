@@ -1,0 +1,12 @@
+{
+  "version": "0.9.8",
+  "date": "2026-12-24",
+  "changes": "Refresh the catalog flag to match the in-game artwork. Keep the existing Dominion fix and gameplay unchanged.",
+  "base": {
+    "name": "vietnam-0.9.7.zip",
+    "version": "0.9.7",
+    "zip": "7d0bafc9d56bc65d75679e4d6b57707bf7ec71ca8f8d2fa6bd077955e40aa9de",
+    "sga": "9de35ce8ca129d0558cd0b2f335be97b374483c714e47a8422f5419147c391df"
+  },
+  "cover_sha256": "f43d36d8ef0e4db2cd97ff8c688b8e6d83df55ed4997555479bba2121c56d4ef"
+}
