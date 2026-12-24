@@ -1,0 +1,39 @@
+{
+  "id": "vietnam",
+  "mod_key": "vietnam",
+  "version": "0.9.5",
+  "date": "2026-12-24",
+  "owner": "813ebcc27f314db9aa5863aeba21c2cc",
+  "base": {
+    "name": "vietnam-0.9.4.zip",
+    "version": "0.9.4",
+    "tag": "vietnam-v0.9.4",
+    "zip": "0fd01106f27d7c6fa40fa8bfbe6a38cf9c35ec12decbf4bfcf58417a94c662e7",
+    "sga": "0317c0d9a050655670e12f307dca25060f2609e11b6ca525f67cf1394c58c376"
+  },
+  "simulation": "scar/vietnam/garrison_civ_ai.scar",
+  "members": {
+    "scar/vietnam/garrison_civ_ai.scar": "ccaca46fd3845cf58a690bed785087405b560635773c662dfcd20c1b2313f146",
+    "ui/icons/garrison/vietnam/presentation/flag_list_small.rrtex": "9548716709a36594c66b072d6aaca45a1e60f1ec911266ce2dc1d8b6716264a7",
+    "ui/icons/garrison/vietnam/presentation_060/flag_list_small.rrtex": "b94559d390ade59f5fcc4acf17e9ead20efee4a5bccd5d2cb79417417f8cef01",
+    "ui/images/garrison/vietnam/presentation/flag_background.rrtex": "44b3ee62a901635f75dbb3c789ed651443b99ffaa01a600a2a6ff1de1f670305",
+    "ui/images/garrison/vietnam/presentation/flag_fade.rrtex": "7d51fe38d03cc8c2b32e78ae5b492027633b858aa81e56e865bdaae8e82ed96b",
+    "ui/images/garrison/vietnam/presentation/flag_list.rrtex": "bbc1a959ae734a37520ca47cf78464aef7bfb704f8a85d5412b71b843f2fcf2c",
+    "ui/images/garrison/vietnam/presentation/flag_list_small.rrtex": "ebd6014142b64471f529d309ca7103d95acca491913495517f77f0daf814c330",
+    "ui/images/garrison/vietnam/presentation/flag_loading.rrtex": "34af520b2f8c9c8227e90cf90d6adcd098d71d4bb4ff0a1bd244682d437fc07c",
+    "ui/images/garrison/vietnam/presentation/flag_mastery.rrtex": "9b54c4dfb5aaf780a114d5acc8ce81f16a29ef4a58b7b3d958605276b88b9f96",
+    "ui/images/garrison/vietnam/presentation/flag_pattern.rrtex": "be9a0831444f0155f898ec39f1741f46a87af24eda57465d197373fd14883eaf",
+    "ui/images/garrison/vietnam/presentation/flag_secondary.rrtex": "ff0db4ec58acb08abd616a23b0e250de2bc640e83efaa6d94edbebc17386ba2e",
+    "ui/images/garrison/vietnam/presentation/flag_secondary_small.rrtex": "dd218ca0f19cb1d813cc68225c0072733054059c96fc450d5c744ce675d85d41",
+    "ui/images/garrison/vietnam/presentation_011/flag_fade.rrtex": "c5dd6e63022bef0fa7576d6c7edc7688d96b564f8064dab83b8c6742a926ef8c",
+    "ui/images/garrison/vietnam/presentation_011/flag_list.rrtex": "64323a7797797a7dcbb0a337eb31781d59ecfb01afd571f9f4b8c84fac9b044e",
+    "ui/images/garrison/vietnam/presentation_011/flag_list_small.rrtex": "02ad588528006845c4ad08dfc41f31f659deccb23df6d9a663a0418e515bcdb7",
+    "ui/images/garrison/vietnam/presentation_011/flag_loading.rrtex": "e309f8d6d49f67b1dd7d0223a43fa369f4805679355712b976a4a54669cb7215",
+    "ui/images/garrison/vietnam/presentation_011/flag_mastery.rrtex": "d566d4ed16f34b27986de597d383d2429236ff658905259aac1f1e4ea8b8a45e",
+    "ui/images/garrison/vietnam/presentation_011/flag_pattern.rrtex": "cec166bda659baa0db5be8e58fcaa384ce80697da83f4dcf4ba1106d7d8f9ee8",
+    "ui/images/garrison/vietnam/presentation_011/flag_secondary.rrtex": "174a22735013c33bc90f2a38f65c3ded9aee3dedb644f6eb6e324dd7469bd54d",
+    "ui/images/garrison/vietnam/presentation_011/flag_secondary_small.rrtex": "267e9211ee19c49edd793063e2ebebe4ae5eeb18d6eb2136a4ef58707eefba3a",
+    "ui/images/garrison/vietnam/presentation_060/flag_background.rrtex": "0e8990088e6f4065b09295524e801f6ec3a1a4df008902fd33abf50266d1509a"
+  },
+  "changes": "Uses world positions for AI construction and stable unit order for AI choices. Updates lobby flags, the loading screen, player card, HUD and mastery banner. Keeps the original tile."
+}
