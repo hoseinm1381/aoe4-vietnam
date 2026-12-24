@@ -1,13 +1,13 @@
 {
   "mods": {
     "vietnam": {
-      "sha256": "7d0bafc9d56bc65d75679e4d6b57707bf7ec71ca8f8d2fa6bd077955e40aa9de",
+      "sha256": "f4098b997e5ea579437b4bcb903aa2ebbb1a59040b9f934bbd67b6057fc5320d",
       "tags": [
         "civilization",
         "vietnam",
         "southeast-asia"
       ],
-      "version": "0.9.7"
+      "version": "0.9.8"
     }
   },
   "schema": "garrison.publisher/v1"
