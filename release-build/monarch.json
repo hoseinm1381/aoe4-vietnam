@@ -1,7 +1,7 @@
 {
   "version": "0.9.7",
   "date": "2026-12-24",
-  "changes": "Preload the Dominion Monarch for this civilization and use its matching squad instead of the English fallback.",
+  "changes": "Preload the Dominion Monarch for this civilization and use its matching squad instead of the English fallback. Refresh the catalog flag to match the in-game artwork.",
   "base": {
     "name": "vietnam-0.9.6.zip",
     "version": "0.9.6",
@@ -15,5 +15,6 @@
   "members": {
     "scar/garrison/vietnam/dispatcher.scar": "87494a13387135b403e8b0df1c966cb4a67a0b11e5d1d12327ff3fd91986d558",
     "garrison/civilizations.json": "98afc286e1760b13946d8026a040015ec32346093d10ebab2b3966301eefc2af"
-  }
+  },
+  "cover_sha256": "f43d36d8ef0e4db2cd97ff8c688b8e6d83df55ed4997555479bba2121c56d4ef"
 }
